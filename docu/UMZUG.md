@@ -54,6 +54,8 @@ damit Google nur die neuen Adressen aufnimmt.
 
 - GitHub-Profil → Edit profile → Website: `https://martin1088.github.io/`
 - Profil-README (Repository `Martin1088/martin1088`) und LinkedIn
+- `README.md` in diesem Repository: in den Website-Links das führende `journey/` streichen
+  (`/`, `/coaching/`, `/journey/`, `/de/`)
 - READMEs der Tutorial-Repositories (Rust-, Java-, Python-, PlantUML-With-Screenreader …)
 
 ## Später: eigene Domain (z. B. martinjurk.de)
