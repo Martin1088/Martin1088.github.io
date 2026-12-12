@@ -1,7 +1,7 @@
 # Website – build and deploy
 
-Live: https://martin1088.github.io/journey/ – moving to https://martin1088.github.io/
-(this repository gets renamed to `Martin1088.github.io`, steps in [UMZUG.md](UMZUG.md)).
+Live: https://martin1088.github.io/ (moved from `/journey/` in December 2026,
+see [UMZUG.md](UMZUG.md)).
 
 One Angular 22 app for the whole site, prerendered to static HTML and
 published to GitHub Pages by `.github/workflows/pages.yml`.

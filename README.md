@@ -1,14 +1,6 @@
-# Martin Jurk
+# martin1088.github.io
 
-Blind backend developer. I build services in Rust and Java – from the API through
-authentication to the Kubernetes deployment. Most recently technical lead for two
-federated data platforms in cancer research.
+Source of my website https://martin1088.github.io/ – work, coaching and my journey,
+in English and German. One Angular app, prerendered and published to GitHub Pages.
 
-## Website
-
-- [Work](https://martin1088.github.io/journey/) – projects and services
-- [Coaching](https://martin1088.github.io/journey/coaching/)
-- [Journey](https://martin1088.github.io/journey/journey/) – from apprenticeship to tech lead
-- [Deutsche Version](https://martin1088.github.io/journey/de/)
-
-Build and deploy notes for the website: [docu/README.md](docu/README.md)
+Build, checks and deployment: [docu/README.md](docu/README.md)

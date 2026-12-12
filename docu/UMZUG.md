@@ -1,30 +1,37 @@
 # Umzug nach https://martin1088.github.io/
 
-Die Seite zieht von `https://martin1088.github.io/journey/` in das Hauptverzeichnis
-`https://martin1088.github.io/`. Code, Workflow und Weiterleitungen sind vorbereitet:
-der Build erkennt am Pages-Pfad selbst, ob er unter `/journey/` oder im Hauptverzeichnis läuft.
+**Erledigt am 12.12.2026.** Die Seite ist von `https://martin1088.github.io/journey/`
+in das Hauptverzeichnis `https://martin1088.github.io/` gezogen. Der Build erkennt am
+Pages-Pfad selbst, ob er unter einem Unterpfad oder im Hauptverzeichnis läuft.
 
-## Warum umbenennen statt kopieren
+## Aufteilung der Repositories
 
-Die englischen Seiten liegen auch nach dem Umzug unter `/journey/…`
-(zum Beispiel `/journey/dkfz/`). Ein Repository mit dem Namen `journey` und eigener
-Pages-Seite würde genau diese Adressen verdecken. Deshalb wird **dieses Repository
-umbenannt** – es gibt danach kein Repository `journey` mehr. Verlauf, Issues, Pull
-Requests und Einstellungen bleiben erhalten, alte Git-Adressen leitet GitHub weiter.
+GitHub vergibt Adressen nach dem Repository-Namen:
 
-## Schritte
+| Repository                      | Zweck                                         |
+|---------------------------------|-----------------------------------------------|
+| `Martin1088/Martin1088.github.io` | diese Website, im Hauptverzeichnis           |
+| `Martin1088/martin1088`         | nur das Profil-README (kein Pages)            |
+| `Martin1088/journey`            | alte Website, Pages aus, archiviert           |
 
-1. **Umbenennen:** Repository → Settings → General → Repository name:
-   `Martin1088.github.io` → Rename.
-2. **Pages prüfen:** Settings → Pages → Source muss „GitHub Actions“ sein.
-3. **Neu bauen:** Actions → „Pages“ → Run workflow (Branch `main`).
-   Der Build schreibt jetzt zusätzlich `robots.txt` und leitet alte Adressen weiter.
-4. **Testen:**
-   - `https://martin1088.github.io/` und `https://martin1088.github.io/de/`
-   - `https://martin1088.github.io/sitemap.xml` und `https://martin1088.github.io/robots.txt`
-   - eine alte Adresse, z. B. `https://martin1088.github.io/journey/de/weg/dkfz/` → muss auf `/de/weg/dkfz/` landen
-5. **Lokale Kopie** (falls vorhanden):
-   `git remote set-url origin https://github.com/Martin1088/Martin1088.github.io.git`
+Die englischen Seiten liegen weiter unter `/journey/…` (zum Beispiel `/journey/dkfz/`).
+Ein Repository `journey` mit eigener Pages-Seite würde genau diese Adressen verdecken –
+deshalb ist Pages dort abgeschaltet.
+
+## Was gemacht wurde
+
+1. Repository `martin1088` (Website-Code) in `Martin1088.github.io` umbenannt:
+   `gh repo rename Martin1088.github.io --yes`
+2. Pages im alten Repository `journey` abgeschaltet und archiviert:
+   `gh api -X DELETE repos/Martin1088/journey/pages`, `gh repo archive Martin1088/journey --yes`
+3. Pages-Quelle „GitHub Actions“ geprüft, Workflow neu gestartet:
+   `gh workflow run pages.yml --ref main -R Martin1088/Martin1088.github.io`
+   (wichtig: erst der neue Build setzt Base-Href, Canonical-Links, Sitemap und `robots.txt` auf die Wurzel).
+4. Neues Repository `Martin1088/martin1088` nur mit dem Profil-README angelegt.
+5. Getestet: `/`, `/de/`, `/coaching/`, `/journey/`, `/sitemap.xml`, `/robots.txt` liefern 200,
+   Canonical ist `https://martin1088.github.io/`, `/journey/de/weg/dkfz/` leitet auf `/de/weg/dkfz/` weiter.
+
+Die frühere Adresse `https://martin1088.github.io/martin1088/` gibt es nicht mehr (404).
 
 ### Alte Adressen
 
@@ -53,9 +60,7 @@ damit Google nur die neuen Adressen aufnimmt.
 ## Links nachziehen
 
 - GitHub-Profil → Edit profile → Website: `https://martin1088.github.io/`
-- Profil-README (Repository `Martin1088/martin1088`) und LinkedIn
-- `README.md` in diesem Repository: in den Website-Links das führende `journey/` streichen
-  (`/`, `/coaching/`, `/journey/`, `/de/`)
+- LinkedIn
 - READMEs der Tutorial-Repositories (Rust-, Java-, Python-, PlantUML-With-Screenreader …)
 
 ## Später: eigene Domain (z. B. martinjurk.de)
