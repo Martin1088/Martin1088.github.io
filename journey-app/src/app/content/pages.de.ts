@@ -1,16 +1,16 @@
 import { CoachingPageContent, WorkPageContent } from './model';
 
 export const WORK_DE: WorkPageContent = {
-  metaTitle: 'Martin Jurk – Backend-Entwickler, Rust & Java',
+  metaTitle: 'Martin Jurk – Blinder Backend-Entwickler, Rust & Java',
   metaDescription:
-    'Martin Jurk: Backend-Entwickler mit Schwerpunkt Rust, Java/Spring Boot, OAuth2/OIDC-Authentifizierung und Kubernetes. Föderierte Datenplattformen in der medizinischen Forschung.',
+    'Martin Jurk: blinder Backend-Entwickler, Research Data Infrastructure Engineer bei GHGA (DKFZ). Rust, Java/Spring Boot, OAuth2/OIDC, Kubernetes und Infrastructure as Code für föderierte Forschungsdateninfrastruktur, zuvor technische Leitung bei ITCC (Kinderkrebsforschung).',
   eyebrow: 'Backend-Entwicklung',
   title: 'Martin Jurk',
   lead:
-    'Backend-Entwickler. Ich baue Services in Rust und Java – von der API über die Authentifizierung bis zum Deployment auf Kubernetes. Zuletzt technische Leitung für zwei föderierte Datenplattformen in der Krebsforschung.',
+    'Blinder Backend-Entwickler. Ich baue Services in Rust und Java – von der API über die Authentifizierung bis zum Deployment auf Kubernetes. Seit November 2026 bin ich Research Data Infrastructure Engineer beim Deutschen Humangenom-Phänomarchiv (GHGA) am DKFZ. Davor war ich technische Leitung des ITCC Federated Data Hub, einer internationalen Datenplattform für die Kinderkrebsforschung.',
   aboutHeading: 'Was ich mache',
   about: [
-    'Mein Schwerpunkt ist das Backend und die Sicherheitsschicht drumherum: REST-APIs, OAuth2 und OIDC, Umgang mit Secrets und Tokens, Deployment in Containern. Die letzten Jahre habe ich an föderierten Systemen gearbeitet – unabhängige Standorte, die sensible Daten austauschen und bei denen jede Freigabe hinterher nachvollziehbar sein muss.',
+    'Mein Schwerpunkt ist das Backend und die Sicherheitsschicht drumherum: REST-APIs, OAuth2 und OIDC, Umgang mit Secrets und Tokens, Deployment in Containern. Die letzten Jahre habe ich an föderierten Systemen gearbeitet – unabhängige Standorte, die sensible Daten austauschen und bei denen jede Freigabe hinterher nachvollziehbar sein muss. Bei GHGA baue ich die Infrastruktur für den sicheren Austausch von Genomdaten als Infrastructure as Code auf – Kubernetes, Helm und Pulumi – und arbeite an einer Trusted Research Environment (TRE), in der Forschende mit sensiblen Daten arbeiten, ohne dass diese die geschützte Umgebung verlassen.',
     'Ich arbeite im Terminal mit Screenreader. Das macht mich genau bei Dingen, die man leicht überspringt: lesbare Architekturdokumentation, reproduzierbare Builds und Oberflächen, die ohne Maus funktionieren.',
   ],
   projectsHeading: 'Ausgewählte Projekte',
@@ -83,13 +83,13 @@ export const WORK_DE: WorkPageContent = {
     { title: 'Rust – im produktiven Einsatz, rund zwei Jahre', detail: 'Axum, Tokio, SeaORM, Loco, Tauri' },
     { title: 'Java und Spring Boot', detail: 'Spring Security (OAuth2/OIDC), Hibernate/JPA, Gradle' },
     { title: 'Identität und Zugriff', detail: 'OAuth2, OIDC, Authentik, Keycloak, Token-Rotation' },
-    { title: 'Infrastruktur', detail: 'Kubernetes (CKAD-zertifiziert), Docker, Helm, GitLab CI, GitHub Actions, Linux, S3' },
+    { title: 'Infrastruktur', detail: 'Kubernetes (CKAD-zertifiziert), Docker, Helm, Infrastructure as Code (Pulumi), GitLab CI, GitHub Actions, Linux, S3' },
     { title: 'Außerdem genutzt', detail: 'Go (Projektebene), Python (Flask, SQLAlchemy), Angular, Svelte, PostgreSQL' },
   ],
   training:
     'Ausgebildeter Fachinformatiker für Anwendungsentwicklung (IHK) am Deutschen Krebsforschungszentrum in Heidelberg.',
   contactHeading: 'Kontakt',
-  contact: 'Ich bin offen für Stellen im Backend – remote oder im Pendelbereich von Karlsruhe.',
+  contact: 'Am liebsten erreichst du mich per E-Mail – für Austausch zu Backend, föderierten Datenplattformen oder barrierefreiem Arbeiten.',
 };
 
 export const COACHING_DE: CoachingPageContent = {
