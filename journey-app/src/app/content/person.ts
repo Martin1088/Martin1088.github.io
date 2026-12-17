@@ -12,12 +12,17 @@ export function personLd(lang: Lang, url: string): object {
       '@type': 'Organization',
       name: lang === 'de' ? 'Deutsches Krebsforschungszentrum (DKFZ)' : 'German Cancer Research Center (DKFZ)',
       url: 'https://www.dkfz.de',
+      department: {
+        '@type': 'Organization',
+        name: lang === 'de' ? 'Deutsches Humangenom-Phänomarchiv (GHGA)' : 'German Human Genome-Phenome Archive (GHGA)',
+        url: 'https://www.ghga.de',
+      },
     },
     hasCredential: {
       '@type': 'EducationalOccupationalCredential',
       name: lang === 'de' ? 'Fachinformatiker für Anwendungsentwicklung (IHK)' : 'IT specialist for application development (IHK)',
     },
-    knowsAbout: ['Rust', 'Java', 'Spring Boot', 'Kubernetes', 'OAuth2', 'OpenID Connect', lang === 'de' ? 'Barrierefreiheit' : 'Accessibility', 'Screen readers'],
+    knowsAbout: ['Rust', 'Java', 'Spring Boot', 'Kubernetes', 'Helm', 'Infrastructure as Code', 'Pulumi', 'GA4GH', 'Trusted Research Environment', 'OAuth2', 'OpenID Connect', lang === 'de' ? 'Barrierefreiheit' : 'Accessibility', 'Screen readers'],
     sameAs: ['https://github.com/Martin1088', 'https://www.linkedin.com/in/martin-jurk-152a31358'],
   };
 }

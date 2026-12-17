@@ -3,7 +3,7 @@ import { CoachingPageContent, WorkPageContent } from './model';
 export const WORK_DE: WorkPageContent = {
   metaTitle: 'Martin Jurk – Blinder Backend-Entwickler, Rust & Java',
   metaDescription:
-    'Martin Jurk: blinder Backend-Entwickler, Research Data Infrastructure Engineer bei GHGA (DKFZ). Rust, Java/Spring Boot, OAuth2/OIDC, Kubernetes und Infrastructure as Code für föderierte Forschungsdateninfrastruktur, zuvor technische Leitung bei ITCC (Kinderkrebsforschung).',
+    'Blinder Backend-Entwickler, Research Data Infrastructure Engineer bei GHGA (DKFZ). Zuvor technische Leitung ITCC (Kinderkrebsforschung). Rust, Java, Kubernetes.',
   eyebrow: 'Backend-Entwicklung',
   title: 'Martin Jurk',
   lead:

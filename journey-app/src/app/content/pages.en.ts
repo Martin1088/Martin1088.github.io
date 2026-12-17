@@ -3,7 +3,7 @@ import { CoachingPageContent, WorkPageContent } from './model';
 export const WORK_EN: WorkPageContent = {
   metaTitle: 'Martin Jurk – Blind Backend Developer, Rust & Java',
   metaDescription:
-    'Martin Jurk: blind backend developer, Research Data Infrastructure Engineer at GHGA (DKFZ). Rust, Java/Spring Boot, OAuth2/OIDC, Kubernetes and Infrastructure as Code for federated research data infrastructure, previously technical lead at ITCC (paediatric cancer research).',
+    'Blind backend developer, Research Data Infrastructure Engineer at GHGA (DKFZ). Previously technical lead of ITCC (paediatric cancer). Rust, Java, Kubernetes.',
   eyebrow: 'Backend Development',
   title: 'Martin Jurk',
   lead:
