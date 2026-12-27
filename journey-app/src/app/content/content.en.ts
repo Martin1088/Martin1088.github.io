@@ -1156,6 +1156,46 @@ grep -n "image:" rendered.yaml                             # which images?`),
 
     // ================================================================
     {
+      id: 'projects',
+      when: 'since 2026',
+      title: 'Projects & talks',
+      short: 'Practical implementations and workshops – this chapter keeps growing.',
+      lead:
+        'This is where I collect what grows out of my journey: practical implementations to rebuild yourself, and talks or workshops where I show how I work blind in the terminal. The chapter grows with every new project.',
+      sections: [
+        {
+          id: 'sightcity-2027',
+          when: '2027 · submitted',
+          title: 'SightCity 2027: Modern software development and cloud engineering – blind in the terminal',
+          story: [
+            '<strong>Status:</strong> workshop at SightCity 2027, 120 minutes, in German. The submission is under way, and the content can still change.',
+            'Modern software development and cloud engineering are seen as fields full of dashboards and visual tools. In three short units I show my working day – entirely with a screen reader, a Braille display and the terminal. Each unit is followed by a short hands-on break.',
+            '<strong>Unit 1 – Terminal and Linux:</strong> why the command line is the most accessible working environment, and what opportunities blind people have in IT, even without a university degree.',
+            '<strong>Unit 2 – Software development with AI:</strong> where AI helps with programming and where its limits are, shown with the <a href="https://github.com/Martin1088/accessible-job-manager">accessible-job-manager</a>, and how to stay in control of your data.',
+            '<strong>Unit 3 – Infrastructure as code and DevOps:</strong> controlling containers, Kubernetes and cloud infrastructure entirely as text, and how to learn new things on your own.',
+            'Materials, exercises and solutions will follow in an accessible GitHub repository.',
+          ],
+          tipsHeading: 'Practical tips',
+          tips: [],
+        },
+        {
+          id: 'umsetzungen',
+          when: 'ongoing',
+          title: 'Practical implementations',
+          story: [
+            '<a href="https://github.com/Martin1088/accessible-job-manager">accessible-job-manager</a>: an accessible job application platform with Spring Boot, Angular and local AI (see the chapter Focus time).',
+            '<a href="https://github.com/Martin1088/Plantuml-With-Screenreader">Plantuml-With-Screenreader</a>: architecture diagrams as text – ERDs, class diagrams, process flows.',
+            '<a href="https://github.com/Martin1088/Python-With-Screenreader">Python-With-Screenreader</a> and <a href="https://github.com/Martin1088/Java-With-Screenreader">Java-With-Screenreader</a>: exercises from my apprenticeship to work through.',
+          ],
+          tipsHeading: 'Practical tips',
+          tips: [],
+        },
+      ],
+    },
+
+    
+    // ================================================================
+    {
       id: 'focus',
       when: 'August – November 2026',
       title: 'Focus time: Accessible Job Manager',
