@@ -1,7 +1,7 @@
 import { ChapterId, Lang } from './model';
 
 /** Pages of their own for single sections of a chapter (apprenticeship years, DKFZ stations). */
-export type SectionPageKey = 'year1' | 'year2' | 'year3' | 'dkfzDev' | 'dkfzLead' | 'ghga';
+export type SectionPageKey = 'year1' | 'year2' | 'year3' | 'dkfzDev' | 'dkfzLead' | 'ghga' | 'sightcity2027';
 export type PageKey = 'work' | 'coaching' | 'journey' | ChapterId | SectionPageKey | 'search';
 
 /**
