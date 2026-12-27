@@ -10,6 +10,8 @@ export type PageKey = 'work' | 'coaching' | 'journey' | ChapterId | SectionPageK
  */
 export const PATHS: Record<Lang, Record<PageKey, string>> = {
   de: {
+    projects: 'de/weg/projekte', 
+    sightcity2027: 'de/weg/projekte/sightcity-2027',
     work: 'de',
     coaching: 'de/coaching',
     journey: 'de/weg',
@@ -26,6 +28,8 @@ export const PATHS: Record<Lang, Record<PageKey, string>> = {
     search: 'de/suche',
   },
   en: {
+    projects: 'journey/projects', 
+    sightcity2027: 'journey/projects/sightcity-2027',
     work: '',
     coaching: 'coaching',
     journey: 'journey',
@@ -43,7 +47,7 @@ export const PATHS: Record<Lang, Record<PageKey, string>> = {
   },
 };
 
-export const CHAPTER_ORDER: ChapterId[] = ['quikstep', 'training', 'dkfz', 'focus'];
+export const CHAPTER_ORDER: ChapterId[] = ['quikstep', 'training', 'dkfz', 'focus', 'projects'];
 
 /**
  * Sections that have a page of their own (section id → page). Their chapter
@@ -56,12 +60,14 @@ export const SECTION_PAGES: Readonly<Record<string, SectionPageKey>> = {
   entwickler: 'dkfzDev',
   leitung: 'dkfzLead',
   ghga: 'ghga',
+  'sightcity-2027': 'sightcity2027',
 };
 
 /** Section pages per chapter, in order, for the submenu. */
 export const SUB_PAGES: Partial<Record<ChapterId, SectionPageKey[]>> = {
   training: ['year1', 'year2', 'year3'],
   dkfz: ['dkfzDev', 'dkfzLead', 'ghga'],
+  projects: ['sightcity2027'],
 };
 
 /** The page a section of a chapter is shown on. */
