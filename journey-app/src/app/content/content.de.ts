@@ -1156,6 +1156,45 @@ grep -n "image:" rendered.yaml                             # welche Images?`),
 
     // ================================================================
     {
+      id: 'projects',
+      when: 'seit 2026',
+      title: 'Projekte & Vorträge',
+      short: 'Praktische Umsetzungen und Workshops – dieses Kapitel wächst mit.',
+      lead:
+        'Hier sammle ich, was aus meinem Weg entsteht: praktische Umsetzungen zum Nachbauen und Vorträge oder Workshops, in denen ich zeige, wie ich blind im Terminal arbeite. Das Kapitel wächst mit jedem neuen Projekt.',
+      sections: [
+        {
+          id: 'sightcity-2027',
+          when: '2027 · eingereicht',
+          title: 'SightCity 2027: Moderne Softwareentwicklung und Cloud Engineering – blind im Terminal',
+          story: [
+            '<strong>Status:</strong> Workshop auf der SightCity 2027, 120 Minuten, auf Deutsch. Die Einreichung läuft, Inhalte können sich noch ändern.',
+            'Moderne Softwareentwicklung und Cloud Engineering gelten als Arbeitsfelder voller Dashboards und visueller Werkzeuge. In drei kurzen Einheiten zeige ich meinen Arbeitsalltag – vollständig mit Screenreader, Braillezeile und Terminal. Nach jeder Einheit folgt eine kurze Praxispause zum Mitmachen.',
+            '<strong>Einheit 1 – Terminal und Linux:</strong> warum die Kommandozeile die zugänglichste Arbeitsumgebung ist und welche Chancen blinde Menschen in der IT haben, auch ohne Studium.',
+            '<strong>Einheit 2 – Softwareentwicklung mit KI:</strong> wo KI beim Programmieren hilft und wo ihre Grenzen liegen, gezeigt am <a href="https://github.com/Martin1088/accessible-job-manager">accessible-job-manager</a>, und wie man die Kontrolle über seine Daten behält.',
+            '<strong>Einheit 3 – Infrastructure as Code und DevOps:</strong> Container, Kubernetes und Cloud-Infrastruktur komplett als Text steuern, und wie man sich selbstständig einarbeitet.',
+            'Materialien, Übungen und Lösungen folgen in einem barrierefreien GitHub-Repository.',
+          ],
+          tipsHeading: 'Praxis-Tipps',
+          tips: [],
+        },
+        {
+          id: 'umsetzungen',
+          when: 'laufend',
+          title: 'Praktische Umsetzungen',
+          story: [
+            '<a href="https://github.com/Martin1088/accessible-job-manager">accessible-job-manager</a>: barrierefreie Bewerbungs-Management-Plattform mit Spring Boot, Angular und lokaler KI (siehe Kapitel Fokuszeit).',
+            '<a href="https://github.com/Martin1088/Plantuml-With-Screenreader">Plantuml-With-Screenreader</a>: Architekturdiagramme als Text – ERDs, Klassendiagramme, Abläufe.',
+            '<a href="https://github.com/Martin1088/Python-With-Screenreader">Python-With-Screenreader</a> und <a href="https://github.com/Martin1088/Java-With-Screenreader">Java-With-Screenreader</a>: Übungen aus meiner Ausbildung zum Nacharbeiten.',
+          ],
+          tipsHeading: 'Praxis-Tipps',
+          tips: [],
+        },
+      ],
+    },
+
+    // ================================================================
+    {
       id: 'focus',
       when: 'August – November 2026',
       title: 'Fokuszeit: Accessible Job Manager',
